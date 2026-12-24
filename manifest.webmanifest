@@ -1,0 +1,16 @@
+{
+	"name": "중세 RTS - 장군의 전장",
+	"short_name": "중세 RTS",
+	"lang": "ko",
+	"id": "./",
+	"start_url": "./",
+	"scope": "./",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#1f1913",
+	"theme_color": "#1f1913",
+	"icons": [
+		{ "src": "index.icon.png", "sizes": "128x128", "type": "image/png" },
+		{ "src": "index.apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+	]
+}

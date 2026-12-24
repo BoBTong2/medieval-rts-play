@@ -1,0 +1,83 @@
+html, body {
+	position: fixed;
+	inset: 0;
+	overflow: hidden;
+	background: #1f1913;
+}
+
+html, body, canvas {
+	touch-action: none;
+	overscroll-behavior: none;
+	-webkit-user-select: none;
+	user-select: none;
+	-webkit-touch-callout: none;
+	-webkit-tap-highlight-color: transparent;
+}
+
+#canvas, #status {
+	position: fixed !important;
+	left: var(--x, 0) !important;   /* Godot이 넣는 인라인 위치보다 우선 */
+	top: var(--y, 0) !important;
+}
+
+#status {
+	right: auto;
+	bottom: auto;
+	width: var(--w, 100%);
+	height: var(--h, 100%);
+}
+
+#gate {
+	position: fixed;
+	left: var(--x, 0);
+	top: var(--y, 0);
+	width: var(--w, 100%);
+	height: var(--h, 100%);
+	box-sizing: border-box;
+	padding: 12px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: safe center;   /* 가로 화면에서 키보드가 올라와도 입력칸이 보이게 */
+	gap: 8px;
+	overflow: auto;
+	background: #1f1913;
+	color: #efe3c8;
+	font: bold 18px sans-serif;
+	z-index: 2;
+}
+
+#gate div {
+	display: flex;
+	gap: 8px;
+}
+
+#gate input, #gate button {
+	height: 44px;
+	box-sizing: border-box;
+	border: 1px solid #8d6f3c;
+	border-radius: 5px;
+	font: 16px sans-serif;
+	color: #efe3c8;
+	background: #2b231a;
+}
+
+#gate input {
+	width: 220px;
+	padding: 0 10px;
+	-webkit-user-select: text;
+	user-select: text;
+	touch-action: auto;
+}
+
+#gate button {
+	padding: 0 18px;
+	background: #4a3a26;
+}
+
+#gate p {
+	margin: 0;
+	min-height: 20px;
+	font: 14px sans-serif;
+	color: #ff8a70;
+}
