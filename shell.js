@@ -38,8 +38,7 @@
 			if (full()) {
 				quiet((document.exitFullscreen || document.webkitExitFullscreen).call(document));
 			} else {
-				const p = request.call(root, { navigationUI: 'hide' });
-				if (p && p.then) quiet(p.then(() => screen.orientation && screen.orientation.lock && screen.orientation.lock('landscape')));
+				quiet(request.call(root, { navigationUI: 'hide' }));   // 가로와 세로를 모두 쓰므로 방향은 잠그지 않음
 			}
 			return true;
 		},
